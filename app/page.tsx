@@ -69,7 +69,7 @@ export default function Home() {
         <div className="hero-grid" />
         <div className="hero-content">
           <div className="eyebrow"><span className="eyebrow-dot" /> MONTREAL & SURROUNDING AREAS</div>
-          <h1>GOOD METAL.<br /><em>GOOD WORK.</em><br />NO NONSENSE.</h1>
+          <h1>CUSTOM <br /><em>WELDING.</em><br />FABRICATION.<br/ >DESIGN.</h1>
           <p className="hero-lede">
             Welding repairs and small custom metalwork for homes, garages and local businesses.
           </p>
