@@ -43,7 +43,7 @@ const projects = [
 function Mark() {
   return (
     <div className="brand-mark" aria-hidden="true">
-      <img src="/images/IMG_7769.jpeg" alt="dirty dog welding logo" />
+      <img src="/images/logo.jpeg" alt="dirty dog welding logo" />
     
     </div>
   );
@@ -136,7 +136,7 @@ export default function Home() {
                 <div className="project-visual">
                   {project.kind === "gate" && <div className="visual-gate"><i /><i /><i /><i /><i /><i /><b /></div>}
                   {project.kind === "bracket" && <div className="visual-bracket"><i /><b /><span /><span /></div>}
-                  {project.kind === "garden" && <div className="visual-garden"><i /><i /><b /><span /></div>}
+                  {project.kind === "garden" && <div className="visual-garden"><img src="/images/custom.jpeg" alt="custom fabrication" /></div>}
                   <span className="concept-label">ILLUSTRATIVE CONCEPT</span>
                 </div>
                 <div className="project-meta"><div><h3>{project.title}</h3><p>{project.tag}</p></div><span>0{index + 1}</span></div>
