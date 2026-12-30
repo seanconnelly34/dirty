@@ -43,8 +43,8 @@ const projects = [
 function Mark() {
   return (
     <div className="brand-mark" aria-hidden="true">
-      <img src="/images/IMG_8206.jpeg" alt="dirty dog welding logo" />
-      <i />
+      <img src="/images/IMG_7769.jpeg" alt="dirty dog welding logo" />
+    
     </div>
   );
 }
@@ -55,10 +55,6 @@ export default function Home() {
       <header className="site-header">
         <a className="brand" href="#top" aria-label="Dirty Dog Welding home">
           <Mark />
-          <span className="brand-copy">
-            <strong>DIRTY DOG</strong>
-            <small>WELDING · MONTREAL</small>
-          </span>
         </a>
         <nav className="desktop-nav" aria-label="Main navigation">
           <a href="#services">Services</a>
