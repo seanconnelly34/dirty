@@ -97,7 +97,7 @@ h2 { font-size:clamp(43px,6vw,76px); line-height:.92; letter-spacing:-3px; font-
 .visual-bracket i { position:absolute; left:20px; top:15px; width:135px; height:110px; border:16px solid #98613e; border-left-width:10px; border-bottom:0; }
 .visual-bracket b { position:absolute; left:20px; bottom:20px; width:145px; height:16px; background:#b17b50; }
 
-.visual-garden { width:190px; height:150px; position:relative; }
+.visual-garden { width:190px; }
 .visual-garden i { position:absolute; bottom:22px; width:8px; height:95px; background:#9b6847; transform:rotate(12deg); }
 
 .visual-garden b { position:absolute; left:18px; right:18px; bottom:18px; height:45px; border:8px solid #9b6847; border-top:0; }
