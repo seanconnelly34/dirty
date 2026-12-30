@@ -134,10 +134,10 @@ export default function Home() {
             {projects.map((project, index) => (
               <article className={`project-card project-${project.kind}`} key={project.kind}>
                 <div className="project-visual">
-                  {project.kind === "gate" && <div className="visual-gate"><i /><i /><i /><i /><i /><i /><b /></div>}
-                  {project.kind === "bracket" && <div className="visual-bracket"><i /><b /><span /><span /></div>}
+                  {project.kind === "gate" && <div className="visual-gate"><img src="/images/gate.jpeg" alt="gate welding" /></div>}
+                  {project.kind === "bracket" && <div className="visual-bracket"><img src="/images/brackets.jpeg" alt="welding brackets" /></div>}
                   {project.kind === "garden" && <div className="visual-garden"><img src="/images/custom.jpeg" alt="custom fabrication" /></div>}
-                  <span className="concept-label">ILLUSTRATIVE CONCEPT</span>
+                  <span className="concept-label"></span>
                 </div>
                 <div className="project-meta"><div><h3>{project.title}</h3><p>{project.tag}</p></div><span>0{index + 1}</span></div>
               </article>

@@ -80,7 +80,7 @@ h2 { font-size:clamp(43px,6vw,76px); line-height:.92; letter-spacing:-3px; font-
 .work-heading p { max-width:310px; color:var(--muted); font-size:13px; line-height:1.7; margin:0 0 5px; }
 .project-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:17px; }
 .project-card { min-width:0; }
-.project-visual { height:270px; background:#1b0e08; border:1px solid rgba(242,232,217,.13); position:relative; overflow:hidden; display:grid; place-items:center; }
+.project-visual { height:350px; background:#1b0e08; border:1px solid rgba(242,232,217,.13); position:relative; overflow:hidden; display:grid; place-items:center; }
 .project-visual:before { content:""; position:absolute; inset:0; background:linear-gradient(145deg,rgba(243,107,43,.08),transparent 55%); }
 .concept-label { position:absolute; bottom:12px; left:13px; color:#a58b77; font-size:8px; letter-spacing:1.5px; }
 .project-meta { display:flex; justify-content:space-between; align-items:flex-start; padding:17px 2px; }
