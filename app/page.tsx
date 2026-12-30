@@ -124,7 +124,7 @@ export default function Home() {
             </article>
           ))}
         </div>
-        <p className="scope-note">I do not take on structural steel, load-bearing work, safety-critical railings or vehicle restraint systems.</p>
+        
       </section>
 
       <section className="work-section" id="work">
@@ -147,7 +147,7 @@ export default function Home() {
               </article>
             ))}
           </div>
-          <p className="concept-disclaimer">These are illustrative concepts, not photographs of completed customer projects.</p>
+        
         </div>
       </section>
 
