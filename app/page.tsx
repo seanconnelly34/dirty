@@ -43,7 +43,7 @@ const projects = [
 function Mark() {
   return (
     <div className="brand-mark" aria-hidden="true">
-      <span>DD</span>
+      <image src="/public/images/IMG_8206.jpg" alt="dirty dog welding logo" />
       <i />
     </div>
   );
