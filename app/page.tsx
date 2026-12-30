@@ -64,9 +64,9 @@ export default function Home() {
           <a href="#services">Services</a>
           <a href="#work">What I do</a>
           <a href="#about">About</a>
-          <a className="nav-cta" href="#contact">Get a quote <span>↗</span></a>
+          <a className="nav-cta" href="#contact">Get a quote </a>
         </nav>
-        <a className="mobile-cta" href="#contact">Get a quote ↗</a>
+        <a className="mobile-cta" href="#contact">Get a quote </a>
       </header>
 
       <section className="hero" id="top">
@@ -79,7 +79,7 @@ export default function Home() {
           </p>
           <div className="hero-actions">
             <a className="button button-orange" href={`${whatsapp}?text=${encodeURIComponent("Hi Dirty Dog Welding, I'd like to ask about a welding job.")}`} target="_blank" rel="noreferrer">
-              Talk about your job <span>↗</span>
+              Talk about your job
             </a>
             <a className="text-link" href="#services">See services <span>↓</span></a>
           </div>
@@ -103,7 +103,7 @@ export default function Home() {
 
       <section className="intro-strip">
         <p>SMALL JOB OR CUSTOM PIECE — <strong>LET’S GET IT SORTED.</strong></p>
-        <a href="#contact">Tell me what you need <span>↗</span></a>
+        <a href="#contact">Tell me what you need </a>
       </section>
 
       <section className="section services-section" id="services">
@@ -118,7 +118,7 @@ export default function Home() {
           {services.map((service) => (
             <article className="service-card" key={service.number}>
               <span className="service-number">{service.number}</span>
-              <div className="service-arrow">↗</div>
+              <div className="service-arrow"></div>
               <h3>{service.title}</h3>
               <p>{service.text}</p>
             </article>
@@ -176,7 +176,7 @@ export default function Home() {
           <div className="contact-panel">
             <div className="contact-panel-top"><span>DIRECT CONTACT</span><span className="online-dot" /> <small>WHATSAPP</small></div>
             <a className="whatsapp-button" href={`${whatsapp}?text=${encodeURIComponent("Hi Dirty Dog Welding, I have a welding job to discuss. My location is: ")}`} target="_blank" rel="noreferrer">
-              Message on WhatsApp <span>↗</span>
+              Message on WhatsApp 
             </a>
             <div className="contact-details">
               <span>PHONE / WHATSAPP</span>
