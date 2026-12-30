@@ -144,7 +144,7 @@ h2 { font-size:clamp(43px,6vw,76px); line-height:.92; letter-spacing:-3px; font-
 }
 @media (max-width: 650px) {
   .site-header { height:200px; padding:0 5vw; }
-  .brand-mark { width:36px; height:36px; }
+  .brand-mark { width:200px; height:200px; }
   .brand-copy strong { font-size:13px; }
   .brand-copy small { font-size:8px; }
   .desktop-nav { display:none; }
